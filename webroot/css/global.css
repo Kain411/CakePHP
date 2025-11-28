@@ -1,0 +1,16 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%; /* Đảm bảo cả html và body chiếm 100% chiều cao màn hình */
+    margin: 0;   /* Loại bỏ khoảng cách mặc định */
+    padding: 0;  /* Loại bỏ khoảng cách mặc định */
+}
+
+/* Áp dụng màu nền cho body (nếu bạn muốn màu nền kéo dài) */
+body {
+    background-color: #ffffff;
+}
